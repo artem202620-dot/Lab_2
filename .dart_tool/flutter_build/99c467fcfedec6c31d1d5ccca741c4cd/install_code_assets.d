@@ -1,0 +1,1 @@
+ C:\\Users\\deyno\\Downloads\\artem_kiuki_22_6\\.dart_tool\\flutter_build\\99c467fcfedec6c31d1d5ccca741c4cd\\native_assets.json: 
